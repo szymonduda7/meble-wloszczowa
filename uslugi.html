@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Usługi | Salwa Meble Włoszczowa</title>
+<meta name="description" content="Meble kuchenne, szafy i garderoby, przedpokoje, meble do salonu, sypialni i biura oraz schody z drewna litego na wymiar. Włoszczowa, tel. 664 834 960.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.js"></script>
+<link rel="stylesheet" href="styles.css">
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          paper: '#f4f4f3',
+          ink: '#141414',
+          'ink-raised': '#222222',
+          'ink-soft': '#55585a',
+          line: '#e3e3e1',
+          red: '#d0201f',
+          'red-dark': '#a8170f',
+          'red-light': '#ff5a4d',
+        },
+        fontFamily: {
+          sans: ['"Instrument Sans"', 'sans-serif'],
+          display: ['"Familjen Grotesk"', 'sans-serif'],
+        },
+      },
+    },
+  };
+</script>
+</head>
+<body class="bg-white text-ink">
+
+<!-- ============ HEADER ============ -->
+<header id="site-header" class="site-header fixed top-0 left-0 right-0 z-50">
+  <div class="max-w-7xl mx-auto px-5 md:px-8 h-16 md:h-20 flex items-center justify-between gap-4">
+    <a href="index.html" class="focus-ring rounded-md leading-none whitespace-nowrap flex items-baseline gap-2">
+      <span class="brand-name text-xl md:text-2xl">SALWA</span>
+      <span class="hidden sm:inline font-display font-semibold text-sm md:text-base tracking-tight">Meble Włoszczowa</span>
+    </a>
+    <nav class="hidden md:flex items-center gap-8 text-[0.95rem] font-medium" aria-label="Główna nawigacja">
+      <a href="uslugi.html" class="nav-link focus-ring" aria-current="page">Usługi</a>
+      <a href="index.html#realizacje" class="nav-link focus-ring">Realizacje</a>
+      <a href="index.html#opinie" class="nav-link focus-ring">Opinie</a>
+      <a href="index.html#kontakt" class="nav-link focus-ring">Kontakt</a>
+    </nav>
+    <div class="flex items-center gap-2">
+      <a href="tel:664834960" class="btn btn-dark px-5 py-2.5 text-sm">
+        <i data-lucide="phone" class="w-4 h-4"></i>
+        <span class="hidden sm:inline">664 834 960</span><span class="sm:hidden">Zadzwoń</span>
+      </a>
+      <button id="menu-toggle" class="md:hidden btn btn-outline w-11 h-11 !p-0" aria-label="Otwórz menu" aria-expanded="false" aria-controls="mobile-menu">
+        <i data-lucide="menu" class="w-5 h-5"></i>
+      </button>
+    </div>
+  </div>
+  <nav id="mobile-menu" class="mobile-menu md:hidden absolute left-0 right-0 top-full bg-white border-b border-line px-5 py-4" aria-label="Menu mobilne">
+    <ul class="flex flex-col text-lg font-semibold">
+      <li><a href="uslugi.html" class="block py-3 border-b border-line">Usługi</a></li>
+      <li><a href="index.html#realizacje" class="block py-3 border-b border-line">Realizacje</a></li>
+      <li><a href="galeria.html" class="block py-3 border-b border-line">Galeria</a></li>
+      <li><a href="index.html#opinie" class="block py-3 border-b border-line">Opinie</a></li>
+      <li><a href="index.html#kontakt" class="block py-3">Kontakt</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<!-- ============ INTRO ============ -->
+<section class="relative pt-28 md:pt-36 pb-12 md:pb-16 px-5 md:px-8">
+  <div class="relative max-w-7xl mx-auto">
+    <a href="index.html" class="text-link text-sm"><i data-lucide="arrow-left" class="w-4 h-4"></i> Strona główna</a>
+    <h1 class="heading-xl mt-6 max-w-4xl">Meble na wymiar <span class="red-mark">do każdego wnętrza</span></h1>
+    <p class="lead mt-6 max-w-2xl">Robimy meble pod konkretne pomieszczenie: od pomiaru, przez dobór płyt, frontów i&nbsp;okuć, po montaż na miejscu. Możesz przyjść z&nbsp;gotowym projektem albo z&nbsp;samym pomysłem.</p>
+    <nav class="mt-9 flex flex-wrap gap-2" aria-label="Spis usług">
+      <a href="#kuchnie" class="btn btn-outline px-4 py-2 text-sm">Kuchnie</a>
+      <a href="#szafy" class="btn btn-outline px-4 py-2 text-sm">Szafy i garderoby</a>
+      <a href="#przedpokoje" class="btn btn-outline px-4 py-2 text-sm">Przedpokoje</a>
+      <a href="#salon" class="btn btn-outline px-4 py-2 text-sm">Salon i sypialnia</a>
+      <a href="#biurowe" class="btn btn-outline px-4 py-2 text-sm">Biurowe</a>
+      <a href="#schody" class="btn btn-outline px-4 py-2 text-sm">Schody z drewna</a>
+    </nav>
+  </div>
+</section>
+
+<!-- ============ KARTY USŁUG ============ -->
+<section class="pb-20 md:pb-28 px-5 md:px-8">
+  <div class="max-w-7xl mx-auto flex flex-col gap-5 md:gap-6">
+
+    <article id="kuchnie" class="surface overflow-hidden grid lg:grid-cols-2 reveal">
+      <div class="aspect-[4/3] lg:aspect-auto lg:min-h-[480px] overflow-hidden bg-paper">
+        <img src="images/10.webp" alt="Grafitowa kuchnia z frontami w dekorze dębu i szufladami cargo przy słupku z piekarnikami" class="w-full h-full object-cover" loading="lazy">
+      </div>
+      <div class="p-7 md:p-10 lg:p-12 flex flex-col">
+        <span class="icon-chip"><i data-lucide="cooking-pot" class="w-5 h-5"></i></span>
+        <h2 class="heading-lg mt-6">Meble kuchenne</h2>
+        <p class="mt-4 text-ink-soft text-lg">Nowoczesne kuchnie bezuchwytowe, klasyczne z&nbsp;frontami ramkowymi i&nbsp;białe na wysoki połysk. Planujemy je tak, żeby każdy centymetr ściany pracował.</p>
+        <ul class="mt-6 grid sm:grid-cols-2 gap-x-6 gap-y-2.5">
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Zabudowa wysoka do sufitu</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Słupki pod piekarnik i&nbsp;lodówkę</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Półwyspy i&nbsp;barki</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Szuflady wewnętrzne i&nbsp;cargo</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Witryny i&nbsp;fronty podnoszone</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Podświetlenie LED nad blatem</li>
+        </ul>
+        <a href="galeria.html" class="text-link mt-auto pt-8">Zobacz kuchnie w galerii <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+      </div>
+    </article>
+
+    <article id="szafy" class="surface overflow-hidden grid lg:grid-cols-2 reveal">
+      <div class="aspect-[4/3] lg:aspect-auto lg:min-h-[480px] overflow-hidden bg-paper lg:order-2">
+        <img src="images/12.webp" alt="Biała szafa pod skosem z otwartymi drzwiami, drążkami i półkami" class="w-full h-full object-cover" loading="lazy">
+      </div>
+      <div class="p-7 md:p-10 lg:p-12 flex flex-col">
+        <span class="icon-chip"><i data-lucide="shirt" class="w-5 h-5"></i></span>
+        <h2 class="heading-lg mt-6">Szafy i&nbsp;garderoby</h2>
+        <p class="mt-4 text-ink-soft text-lg">Zabudowujemy wnęki, skosy na poddaszu i&nbsp;miejsce pod schodami. Wnętrze szafy układamy pod to, co w&nbsp;niej trzymasz.</p>
+        <ul class="mt-6 grid sm:grid-cols-2 gap-x-6 gap-y-2.5">
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Szafy wnękowe od podłogi do sufitu</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Szafy pod skosem</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Zabudowa pod schodami</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Drzwi przesuwne z&nbsp;lustrem</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Garderoby z&nbsp;drążkami i&nbsp;szufladami</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Zabudowy całych ścian</li>
+        </ul>
+        <blockquote class="mt-7 border-l-[3px] border-red pl-4 text-ink-soft italic">„Precyzyjny, dokładny i&nbsp;solidny.” <span class="not-italic font-semibold text-ink">Magdalena W.</span></blockquote>
+      </div>
+    </article>
+
+    <article id="przedpokoje" class="surface overflow-hidden grid lg:grid-cols-2 reveal">
+      <div class="aspect-[4/3] lg:aspect-auto lg:min-h-[480px] overflow-hidden bg-paper">
+        <img src="images/7.webp" alt="Przedpokój z lamelami w dekorze dębu, tapicerowanym siedziskiem i podświetleniem LED" class="w-full h-full object-cover" loading="lazy">
+      </div>
+      <div class="p-7 md:p-10 lg:p-12 flex flex-col">
+        <span class="icon-chip"><i data-lucide="door-open" class="w-5 h-5"></i></span>
+        <h2 class="heading-lg mt-6">Przedpokoje</h2>
+        <p class="mt-4 text-ink-soft text-lg">Przedpokój to pierwsze, co widzą goście. Robimy zabudowy, w&nbsp;których kurtki, buty i&nbsp;torby znikają za frontami, a&nbsp;zostaje wygodne miejsce do siadania.</p>
+        <ul class="mt-6 grid sm:grid-cols-2 gap-x-6 gap-y-2.5">
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Szafy na odzież i&nbsp;obuwie</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Siedziska tapicerowane</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Lamele i&nbsp;panele ścienne</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Podświetlenie LED</li>
+        </ul>
+        <a href="galeria.html" class="text-link mt-auto pt-8">Zobacz przedpokoje w galerii <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+      </div>
+    </article>
+
+    <article id="salon" class="surface overflow-hidden grid lg:grid-cols-2 reveal">
+      <div class="aspect-[4/3] lg:aspect-auto lg:min-h-[480px] overflow-hidden bg-paper lg:order-2">
+        <img src="images/6.webp" alt="Ściana TV na wysoki połysk z podświetlanymi witrynami ze szklanymi półkami" class="w-full h-full object-cover" style="object-position:50% 40%" loading="lazy">
+      </div>
+      <div class="p-7 md:p-10 lg:p-12 flex flex-col">
+        <span class="icon-chip"><i data-lucide="sofa" class="w-5 h-5"></i></span>
+        <h2 class="heading-lg mt-6">Salon i&nbsp;sypialnia</h2>
+        <p class="mt-4 text-ink-soft text-lg">Meble pokojowe i&nbsp;do sypialni w&nbsp;jednym stylu z&nbsp;resztą domu. Od pojedynczej komody po zabudowę całej ściany z&nbsp;telewizorem.</p>
+        <ul class="mt-6 grid sm:grid-cols-2 gap-x-6 gap-y-2.5">
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Ściany TV i&nbsp;szafki RTV</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Witryny przeszklone</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Komody i&nbsp;szafki nocne</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Ławki i&nbsp;siedziska pod oknem</li>
+        </ul>
+        <blockquote class="mt-7 border-l-[3px] border-red pl-4 text-ink-soft italic">„Polecam serdecznie. Pełen profesjonalizm w&nbsp;każdym szczególe.” <span class="not-italic font-semibold text-ink">Tomasz S.</span></blockquote>
+      </div>
+    </article>
+
+    <article id="biurowe" class="surface overflow-hidden grid lg:grid-cols-2 reveal">
+      <div class="aspect-[4/3] lg:aspect-auto lg:min-h-[480px] overflow-hidden bg-paper">
+        <img src="images/15.webp" alt="Biurko z blatem w dekorze dębu, szafką i wysuwaną półką na klawiaturę" class="w-full h-full object-cover" loading="lazy">
+      </div>
+      <div class="p-7 md:p-10 lg:p-12 flex flex-col">
+        <span class="icon-chip"><i data-lucide="briefcase" class="w-5 h-5"></i></span>
+        <h2 class="heading-lg mt-6">Meble biurowe</h2>
+        <p class="mt-4 text-ink-soft text-lg">Biurka i&nbsp;zabudowy do domowego gabinetu, pokoju ucznia i&nbsp;biura firmy. Wymiar blatu i&nbsp;szafek dobieramy do miejsca i&nbsp;sposobu pracy.</p>
+        <ul class="mt-6 grid sm:grid-cols-2 gap-x-6 gap-y-2.5">
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Biurka proste i&nbsp;narożne</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Szafki i&nbsp;kontenery z&nbsp;szufladami</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Regały i&nbsp;szafy na dokumenty</li>
+          <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Meble do biur i&nbsp;lokali</li>
+        </ul>
+      </div>
+    </article>
+
+    <article id="schody" class="surface p-7 md:p-10 lg:p-12 grid lg:grid-cols-[1fr_1fr] gap-8 lg:gap-12 reveal">
+      <div class="flex flex-col">
+        <span class="icon-chip"><i data-lucide="trees" class="w-5 h-5"></i></span>
+        <h2 class="heading-lg mt-6">Schody z&nbsp;drewna litego</h2>
+        <p class="mt-4 text-ink-soft text-lg">Oprócz mebli wykonujemy schody z&nbsp;litego drewna. Mierzymy klatkę schodową na miejscu i&nbsp;dopasowujemy stopnie do konstrukcji, a&nbsp;przestrzeń pod schodami możemy od razu zabudować szafami.</p>
+      </div>
+      <ul class="space-y-2.5 lg:pt-[4.4rem]">
+        <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Stopnie z&nbsp;drewna litego na wymiar</li>
+        <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Obłożenie schodów betonowych</li>
+        <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Pomiar i&nbsp;montaż na miejscu</li>
+        <li class="flex gap-2.5"><i data-lucide="check" class="w-5 h-5 text-red shrink-0 mt-0.5"></i>Szafy i&nbsp;schowki pod schodami</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- ============ CTA ============ -->
+<section class="relative bg-ink text-white on-dark overflow-hidden">
+  <div class="red-bar h-2 w-full" aria-hidden="true"></div>
+  <div class="relative max-w-7xl mx-auto px-5 md:px-8 py-20 md:py-24 grid lg:grid-cols-[1.2fr_1fr] gap-10 items-center">
+    <div class="reveal">
+      <h2 class="heading-lg">Masz wymiary albo pomysł? <span class="text-red-light">Wycena jest darmowa.</span></h2>
+      <p class="lead mt-5 max-w-2xl">Zadzwoń od poniedziałku do piątku w&nbsp;godzinach 8:00–18:00 albo wyślij szkic i&nbsp;zdjęcia mailem. Odezwiemy się z&nbsp;propozycją i&nbsp;ceną.</p>
+    </div>
+    <div class="flex flex-col sm:flex-row lg:flex-col gap-3 lg:items-end reveal">
+      <a href="tel:664834960" class="btn btn-red px-7 py-4 text-base"><i data-lucide="phone" class="w-5 h-5"></i> 664 834 960</a>
+      <a href="mailto:biurosalwa@wp.pl?subject=Wycena%20mebli" class="btn btn-outline px-7 py-4 text-base"><i data-lucide="mail" class="w-5 h-5"></i> biurosalwa@wp.pl</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-ink text-[#b5b5b5] on-dark">
+  <div class="red-bar h-1.5 w-full" aria-hidden="true"></div>
+  <div class="max-w-7xl mx-auto px-5 md:px-8 py-12 grid md:grid-cols-3 gap-8 text-[0.95rem]">
+    <div>
+      <p class="leading-none"><span class="brand-name text-2xl !text-red-light">SALWA</span> <span class="font-display font-semibold text-white">Meble Włoszczowa</span></p>
+      <p class="mt-3">Woodworkers Mariusz Salwa. Meble na wymiar i&nbsp;schody z&nbsp;drewna litego.</p>
+    </div>
+    <div>
+      <p class="text-white font-semibold">Kontakt</p>
+      <p class="mt-2"><a href="tel:664834960" class="hover:text-red-light transition-colors">664 834 960</a><br><a href="mailto:biurosalwa@wp.pl" class="hover:text-red-light transition-colors">biurosalwa@wp.pl</a><br>Os. J. Brożka 24/5, 29-100 Włoszczowa</p>
+    </div>
+    <div>
+      <p class="text-white font-semibold">Strona</p>
+      <p class="mt-2 flex flex-col gap-1">
+        <a href="uslugi.html" class="hover:text-red-light transition-colors w-fit">Usługi</a>
+        <a href="galeria.html" class="hover:text-red-light transition-colors w-fit">Galeria</a>
+        <a href="index.html#opinie" class="hover:text-red-light transition-colors w-fit">Opinie</a>
+        <a href="index.html#kontakt" class="hover:text-red-light transition-colors w-fit">Kontakt</a>
+      </p>
+    </div>
+  </div>
+  <div class="border-t border-white/10">
+    <p class="max-w-7xl mx-auto px-5 md:px-8 py-5 text-sm">© <span id="year">2026</span> Woodworkers Mariusz Salwa, Włoszczowa</p>
+  </div>
+</footer>
+
+<!-- ============ LIGHTBOX ============ -->
+<div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Podgląd zdjęcia">
+  <button id="lb-close" class="lb-btn top-4 right-4" aria-label="Zamknij"><i data-lucide="x" class="w-5 h-5"></i></button>
+  <button id="lb-prev" class="lb-btn left-3 md:left-6 top-[calc(50%-1.5rem)]" aria-label="Poprzednie zdjęcie"><i data-lucide="chevron-left" class="w-5 h-5"></i></button>
+  <button id="lb-next" class="lb-btn right-3 md:right-6 top-[calc(50%-1.5rem)]" aria-label="Następne zdjęcie"><i data-lucide="chevron-right" class="w-5 h-5"></i></button>
+  <figure>
+    <img id="lb-img" src="" alt="">
+    <figcaption id="lb-cap"></figcaption>
+  </figure>
+</div>
+
+<script src="main.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
