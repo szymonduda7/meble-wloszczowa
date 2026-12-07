@@ -83,16 +83,29 @@ document.querySelectorAll('.hours-row').forEach(row => {
 
 // gallery filters (galeria.html)
 const filters = document.querySelectorAll('.gallery-filter');
-filters.forEach(btn => btn.addEventListener('click', () => {
-  const cat = btn.dataset.filter;
+const applyFilter = cat => {
   filters.forEach(b => {
-    const on = b === btn;
+    const on = b.dataset.filter === cat;
     b.classList.toggle('btn-dark', on);
     b.classList.toggle('btn-outline', !on);
     b.setAttribute('aria-pressed', String(on));
   });
   items.forEach(i => i.classList.toggle('is-hidden', cat !== 'wszystkie' && i.dataset.cat !== cat));
+};
+filters.forEach(btn => btn.addEventListener('click', () => {
+  const cat = btn.dataset.filter;
+  applyFilter(cat);
+  // keep the chosen category in the address so it can be shared or reloaded
+  const url = new URL(window.location.href);
+  if (cat === 'wszystkie') url.searchParams.delete('kategoria');
+  else url.searchParams.set('kategoria', cat);
+  history.replaceState(null, '', url);
 }));
+// open galeria.html?kategoria=kuchnie with that category already selected
+if (filters.length) {
+  const requested = new URLSearchParams(window.location.search).get('kategoria');
+  if (requested && Array.from(filters).some(b => b.dataset.filter === requested)) applyFilter(requested);
+}
 
 // reviews: horizontal carousel on mobile with arrows and dots
 const reviewsTrack = document.getElementById('reviews-track');
