@@ -274,3 +274,6 @@ button:focus-visible {
   .reveal { opacity: 1; transform: none; transition: none; }
   .btn, .card-link, .gallery-item img, .text-link svg, .mobile-menu, .lb-btn, .review-dot, .icon-chip, .nav-link::after { transition: none !important; }
 }
+
+/* lead paragraphs: every sentence starts on its own line, wrapped evenly */
+.lead .line { display: block; text-wrap: balance; }
