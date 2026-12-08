@@ -193,6 +193,14 @@ button:focus-visible {
 .gallery-item:active img { transform: scale(1.01); }
 .gallery-item.is-hidden { display: none; }
 
+/* gallery page: photos grouped by realization */
+.realizacja { padding: 2.5rem 0; border-top: 1px solid var(--line); scroll-margin-top: 6rem; }
+.realizacja:first-child { border-top: 0; }
+@media (min-width: 768px) { .realizacja { padding: 3.25rem 0; } }
+.realizacja.is-hidden { display: none; }
+.realizacja-meta { font-size: 0.85rem; font-weight: 600; color: var(--ink-soft); letter-spacing: 0.01em; }
+.realizacja-cat { color: var(--red); text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.78rem; }
+
 .lightbox {
   position: fixed;
   inset: 0;

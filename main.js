@@ -44,7 +44,8 @@ if (lightbox) {
   const lbCap = document.getElementById('lb-cap');
   let current = 0;
   let lastFocus = null;
-  const visibleItems = () => items.filter(i => !i.classList.contains('is-hidden'));
+  // skip photos hidden by "show more" or by a filtered-out realization
+  const visibleItems = () => items.filter(i => !i.closest('.is-hidden'));
   const openAt = index => {
     const list = visibleItems();
     current = (index + list.length) % list.length;
@@ -83,6 +84,7 @@ document.querySelectorAll('.hours-row').forEach(row => {
 
 // gallery filters (galeria.html)
 const filters = document.querySelectorAll('.gallery-filter');
+const realizations = document.querySelectorAll('.realizacja');
 const applyFilter = cat => {
   filters.forEach(b => {
     const on = b.dataset.filter === cat;
@@ -90,7 +92,7 @@ const applyFilter = cat => {
     b.classList.toggle('btn-outline', !on);
     b.setAttribute('aria-pressed', String(on));
   });
-  items.forEach(i => i.classList.toggle('is-hidden', cat !== 'wszystkie' && i.dataset.cat !== cat));
+  realizations.forEach(r => r.classList.toggle('is-hidden', cat !== 'wszystkie' && r.dataset.cat !== cat));
 };
 filters.forEach(btn => btn.addEventListener('click', () => {
   const cat = btn.dataset.filter;
