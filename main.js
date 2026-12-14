@@ -105,7 +105,10 @@ filters.forEach(btn => btn.addEventListener('click', () => {
 }));
 // open galeria.html?kategoria=kuchnie with that category already selected
 if (filters.length) {
-  const requested = new URLSearchParams(window.location.search).get('kategoria');
+  // 'pokoje' was split into rtv / sypialnie / biura; old links open the RTV filter
+  const legacy = { pokoje: 'rtv' };
+  const param = new URLSearchParams(window.location.search).get('kategoria');
+  const requested = legacy[param] || param;
   if (requested && Array.from(filters).some(b => b.dataset.filter === requested)) applyFilter(requested);
 }
 
